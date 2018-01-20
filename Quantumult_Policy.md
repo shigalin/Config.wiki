@@ -52,6 +52,8 @@ Latency Policy我就不多介绍，就是选择几组节点进行测速然后得
 如下图所示，一般人也不需要什么场景分WiFi或者移动网络，也不需要看Netflix切换，只需要最终测速结果就好。
 那只要新增Latency Policy加入需要测速的节点，启用方法就是规则中选择相应的测速组就好，比如DOMAIN-KEYWORD,youtube,⌚️Alias。（Quantumult在更新规则的时候可以选择策略，默认是PROXY的那些点击选择自己的Latency Policy就可以了。）
 
-![Latency Policy](https://cdn-pro.dprcdn.net/files/acc_56260/4D1iKi)
+临时修改:还未配图，起床之后再配。最适合大众的应该『动静结合』，DOMAIN-KEYWORD,youtube,✔️Alias，在大多数情况下✔️Alias中勾选的是⌚️Alias，但是在必要时仍可以切换，这样才是最方便的，这可以满足大多数需求。如果只有动（Latency Policy）的话略有点掌控不住的感觉，当然最终如何选择考自己啦。
+就『动静结合』为例，Apple服务我平时选择代理和节点，如果想方便切换成直连的话很方便，如果规则后面是Latency Policy就麻烦一点了。
 
+![Latency Policy](https://cdn-pro.dprcdn.net/files/acc_56260/4D1iKi)
 
