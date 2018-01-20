@@ -28,6 +28,6 @@ Latency Policy我就不多介绍，就是选择几组节点进行测速然后得
 
 * 如果说✔️Alias这个例子是属于意外的情况的话，因为【☁️Alias】是我大多数情况使用的一种场景，我也不会随意去改。那如果有个【✔️Netflix】这类Static Policy，那切换次数应该会频繁一点，因为Netflix不同区域的内容不一样，你可以在【✔️Netflix】设置很多节点，可能有时候需要美国IP，有时候需要日本IP。这时候并不需要【☁️Alias】这种场景，只需要快速切换节点。
 
-* 依次类推你可以自由选择，可能有些人不需要切换干嘛，也不需要特定的节点，那开启PROXY，使用测速出来的节点就好。
+* 依次类推你可以自由选择，可能有些人不需要切换干嘛，也不需要特定的节点，那开启PROXY的测速，使用DOMAIN-KEYWORD,youtube,PROXY就好。
 
 ![Static Policy](https://cdn-pro.dprcdn.net/files/acc_56260/tyABzc)
