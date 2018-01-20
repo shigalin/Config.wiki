@@ -1,0 +1,33 @@
+## 我日常使用Quantumult的三种Policy
+
+**三种Policy有的可以互相嵌套，玩法很丰富，主要用法每个人和各不相同，可能有些人只用得到一个，有人需要两个，有的需要三个。**
+
+![三种Policy](https://cdn-pro.dprcdn.net/files/acc_56260/W8hr3Q)
+
+### 介绍三种Policy
+1. **SSID Policy**：分别选择在WiFi和移动网络中使用的策略，也可以指定特定WiFi下的使用的策略。**注意**：策略可以是某个节点、Latency Policy、Static Policy、PROXY、DIRECT、REJECT
+2. **Latency Policy**：测速组，启动时测速，然后每20分钟测速一次。主要是选中几组节点进行URL测速，防止某个节点掉线而影响使用的情况。**注意**：测速，只是比较延迟，和实际的下载速度并没有关系。所以建议选择的时候最好是速度差不多的节点在一起，那种延迟低但是速度不快的最好不要选择
+3. **Static Policy**：按照中文理解是静态策略，这个策略是需要手动操作的，所以如果设置Static Policy之后APP会多个Switch标签，具体后面说
+
+### 我的使用
+### 首先说明，我已开启默认的Latency Policy——PROXY
+**下面所有截图中名称带勾符号✔️的是Static Policy，带云符号☁️的SSID Policy，带手表符号⌚️的是Latency Policy**
+
+### 理解一
+**SSID Policy**
+按照我个人的使用过程中，我将它理解为场景。如下图所示，我在WiFi和移动网络下设置为PROXY的测速组，Mayuyu_5G是一个具有代理功能的无线路由器，所以我设置为直连，走路由器的代理。
+
+![SSID Policy](https://cdn-pro.dprcdn.net/files/acc_56260/SdPhtN)
+
+**Static Policy**
+Latency Policy我就不多介绍，就是选择几组节点进行测速然后得出一个最优节点。比如新建一个日本的Static Policy，然后里面都选择日本的节点，方便自己需要即可。
+我这边是将Static Policy当作一个总开关，所以我规则后的名字是Static Policy的名称。比如DOMAIN-KEYWORD,youtube,✔️Alias。
+之前我说了，我将SSID Policy当作一种场景，那一般情况我就按照这种场景来，不用管什么就好。
+
+* 以这条DOMAIN-KEYWORD,youtube,✔️Alias举例好了，我【✔️Alias】默认的的选择是【☁️Alias】，而【☁️Alias】除了Mayuyu_5G以外的情况都是走PROXY这个测速组，在一般情况下并不影响，因为不管PROXY结果是怎样我都能使用，但当我遇到需要观看油管某个区域视频的时候就为难了，因为PROXY的结果是哪国IP不固定，这时候我可以在Switch面板中选择美国GIA这个节点，那规则中所有的【✔️Alias】都是走【美国GIA】，即使在Mayuyu_5G，因为已经没有使用【☁️Alias】这个场景了。
+
+* 不同的情况我也可以【⌚️移动】这样的Latency Policy。如果说✔️Alias这个例子是属于意外的情况的话，因为【☁️Alias】是我大多数情况使用的一种场景，我也不会随意去改。那如果有个【✔️Netflix】这类Static Policy，那切换次数应该会频繁一点，因为Netflix不同区域的内容不一样，你可以在【✔️Netflix】设置很多节点，可能有时候需要美国IP，有时候需要日本IP。这时候并不需要【☁️Alias】这种场景，只需要快速切换节点。
+
+* 依次类推你可以自由选择，可能有些人不需要切换干嘛，也不需要特定的节点，那开启PROXY，使用测速出来的节点就好。
+
+![Static Policy](https://cdn-pro.dprcdn.net/files/acc_56260/tyABzc)
