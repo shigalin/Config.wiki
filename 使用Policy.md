@@ -1,6 +1,7 @@
 ## 我日常使用Quantumult的三种Policy
 
 **三种Policy有的可以互相嵌套，玩法很丰富，主要用法各不相同，可能有些人只用得到一个，有人需要两个，有的需要三个。**
+**写了三种设置，如果不折腾，直接拉到最底下**
 
 ![三种Policy](https://cdn-pro.dprcdn.net/files/acc_56260/W8hr3Q)
 
@@ -31,3 +32,22 @@ Latency Policy我就不多介绍，就是选择几组节点进行测速然后得
 * 依次类推你可以自由选择，可能有些人不需要切换干嘛，也不需要特定的节点，那开启PROXY的测速，使用DOMAIN-KEYWORD,youtube,PROXY就好。
 
 ![Static Policy](https://cdn-pro.dprcdn.net/files/acc_56260/tyABzc)
+
+### 理解二
+
+**下面这种逻辑我并不常用，如果有问题请与我联系进行修正**
+
+待补充，先写一种最简单的
+
+### 理解三
+
+**这可能是最常使用的**
+
+新建一个Latency Policy，自带的PROXY最多只能选择10组节点，如果是订阅的话可能不止10组，最新TF版中新建的Latency Policy没有限制（或者说能加的数量很多，能超过10个起码，上限并没有尝试）
+
+如下图所示，一般人也不需要什么场景分WiFi或者移动网络，也不需要看Netflix切换，只需要最终测速结果就好。
+那只要新增Latency Policy加入需要测速的结果，启用方法就是规则中选择相应的测速组就好，比如DOMAIN-KEYWORD,youtube,⌚️Alias。（Quantumult在更新规则的时候可以选择策略，默认是PROXY的那些点击选择自己的Latency Policy就可以了。）
+
+![Latency Policy](https://cdn-pro.dprcdn.net/files/acc_56260/4D1iKi)
+
+
