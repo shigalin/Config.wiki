@@ -37,7 +37,7 @@ Latency Policy我就不多介绍，就是选择几组节点进行测速然后得
 
 **下面这种逻辑我并不常用，如果有问题请与我联系进行修正**
 
-之前我说SSID Policy我觉得是一个场景，那第二种方法就是让我的规则选择的就是一个场景，然后在场景中切换。最终的体现是这样的：DOMAIN-KEYWORD,youtube,☁️Alias
+之前说SSID Policy我把它当作一个场景，那第二种方法就是让我的规则选择的就是一个场景，然后在场景中切换。最终的体现是这样的：DOMAIN-KEYWORD,youtube,☁️Alias
 
 如下图所示，平时默认是的一组Latency Policy，在我需要的时候可以切换成另一组Latency Policy或者是节点之类的，甚至可以是另一个SSID Policy，当然如果是SSID Policy可能逻辑有点乱，主要是说明Policy设置的丰富性。
 
