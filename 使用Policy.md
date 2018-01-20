@@ -43,10 +43,10 @@ Latency Policy我就不多介绍，就是选择几组节点进行测速然后得
 
 **这可能是最常使用的**
 
-新建一个Latency Policy，自带的PROXY最多只能选择10组节点，如果是订阅的话可能不止10组，最新TF版中新建的Latency Policy没有限制（或者说能加的数量很多，能超过10个起码，上限并没有尝试）
+新建一个Latency Policy，自带的PROXY最多只能选择10组节点，如果是订阅的话可能不止10组，最新TF版中新建的Latency Policy没有限制（或者说能加的数量很多，起码能超过10个，上限并没有尝试）
 
 如下图所示，一般人也不需要什么场景分WiFi或者移动网络，也不需要看Netflix切换，只需要最终测速结果就好。
-那只要新增Latency Policy加入需要测速的结果，启用方法就是规则中选择相应的测速组就好，比如DOMAIN-KEYWORD,youtube,⌚️Alias。（Quantumult在更新规则的时候可以选择策略，默认是PROXY的那些点击选择自己的Latency Policy就可以了。）
+那只要新增Latency Policy加入需要测速的节点，启用方法就是规则中选择相应的测速组就好，比如DOMAIN-KEYWORD,youtube,⌚️Alias。（Quantumult在更新规则的时候可以选择策略，默认是PROXY的那些点击选择自己的Latency Policy就可以了。）
 
 ![Latency Policy](https://cdn-pro.dprcdn.net/files/acc_56260/4D1iKi)
 
