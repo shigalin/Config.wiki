@@ -24,9 +24,9 @@ Latency Policy我就不多介绍，就是选择几组节点进行测速然后得
 我这边是将Static Policy当作一个总开关，所以我规则后的名字是Static Policy的名称。比如DOMAIN-KEYWORD,youtube,✔️Alias。
 之前我说了，我将SSID Policy当作一种场景，那一般情况我就按照这种场景来，不用管什么就好。
 
-* 以这条DOMAIN-KEYWORD,youtube,✔️Alias举例，我【✔️Alias】默认的的选择是【☁️Alias】，而【☁️Alias】除了Mayuyu_5G以外的情况都是走PROXY这个测速组，在一般情况下并不影响，因为不管PROXY结果是怎样我都能使用，但当我遇到需要观看油管某个区域视频的时候就为难了，因为PROXY的结果是哪国IP不固定，这时候我可以在Switch面板中选择美国GIA这个节点，那规则中所有的【✔️Alias】都是走【美国GIA】，即使在Mayuyu_5G，因为已经没有使用【☁️Alias】这个场景了。
+* 以这条DOMAIN-KEYWORD,youtube,✔️Alias举例，我【✔️Alias】默认的的选择是【☁️Alias】，而【☁️Alias】除了Mayuyu_5G以外的情况都是走PROXY这个测速组，在一般情况下并不影响，因为不管PROXY结果是怎样我都能使用，但当我遇到需要观看油管某个区域视频的时候就为难了，因为PROXY的结果是哪国IP不固定，这时候我可以在Switch面板中选择美国GIA这个节点，那规则中所有的【✔️Alias】都是走【美国GIA】，即使在Mayuyu_5G，因为已经没有使用【☁️Alias】这个场景了。不同的情况我也可以切换到【⌚️移动】这样的Latency Policy。
 
-* 不同的情况我也可以【⌚️移动】这样的Latency Policy。如果说✔️Alias这个例子是属于意外的情况的话，因为【☁️Alias】是我大多数情况使用的一种场景，我也不会随意去改。那如果有个【✔️Netflix】这类Static Policy，那切换次数应该会频繁一点，因为Netflix不同区域的内容不一样，你可以在【✔️Netflix】设置很多节点，可能有时候需要美国IP，有时候需要日本IP。这时候并不需要【☁️Alias】这种场景，只需要快速切换节点。
+* 如果说✔️Alias这个例子是属于意外的情况的话，因为【☁️Alias】是我大多数情况使用的一种场景，我也不会随意去改。那如果有个【✔️Netflix】这类Static Policy，那切换次数应该会频繁一点，因为Netflix不同区域的内容不一样，你可以在【✔️Netflix】设置很多节点，可能有时候需要美国IP，有时候需要日本IP。这时候并不需要【☁️Alias】这种场景，只需要快速切换节点。
 
 * 依次类推你可以自由选择，可能有些人不需要切换干嘛，也不需要特定的节点，那开启PROXY，使用测速出来的节点就好。
 
