@@ -20,13 +20,12 @@
 * 选择Latency Policy之后在使用过程中并不需要切换工作，除非节点全挂，再进Policy设置
 
 ### 理解一
-**SSID Policy**
+**SSID Policy**：
 按照我个人的使用过程中，我将它理解为场景。如下图所示，我在WiFi和移动网络下设置为PROXY的测速组，Mayuyu_5G是一个具有代理功能的无线路由器，所以我设置为直连，走路由器的代理。
 
 ![SSID Policy](https://cdn-pro.dprcdn.net/files/acc_56260/SdPhtN)
 
-**Static Policy**
-Latency Policy我就不多介绍，就是选择几组节点进行测速然后得出一个最优节点。比如新建一个日本的Static Policy，然后里面都选择日本的节点，方便自己需要即可。
+**Static Policy**：
 我这边是将Static Policy当作一个总开关，所以我规则后的名字是Static Policy的名称。比如DOMAIN-KEYWORD,youtube,✔️Alias。
 之前我说了，我将SSID Policy当作一种场景，那一般情况我就按照这种场景来，不用管什么就好。
 
