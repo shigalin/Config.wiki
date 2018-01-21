@@ -22,7 +22,8 @@
 
 ### 理解一
 
-**这可能是最常使用的**
+**这可能是最常使用的**，
+**跟Surge中Group和Auto的组合类似**
 
 1. 新建一个或者多个Latency Policy（如⌚️移动）并选择需要测速的节点
 2. 新建一个Static Policy（如✔️Alias）并选择一个或者多个Latency Policy，并根据需求添加节点或者是DIRECT
