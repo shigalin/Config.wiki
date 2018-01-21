@@ -15,8 +15,8 @@
 **下面所有截图中名称带勾符号✔️的是Static Policy，带云符号☁️的SSID Policy，带手表符号⌚️的是Latency Policy**
 
 ### 最简单的情况
-规则中直接选择Latency Policy（或者开启测试的PROXY）并没有Switch的过程，所以就不截图叙述了
-选择Latency Policy之后在使用过程中并不需要切换工作，除非节点全挂，再进Policy设置
+* 规则中直接选择Latency Policy（或者开启测试的PROXY）并没有Switch的过程，所以就不截图叙述了
+* 选择Latency Policy之后在使用过程中并不需要切换工作，除非节点全挂，再进Policy设置
 
 ### 理解一
 **SSID Policy**
