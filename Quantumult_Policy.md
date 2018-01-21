@@ -1,5 +1,6 @@
 ## 我日常使用Quantumult的三种Policy
 
+* **为什么使用Policy？对我来说就是在某个节点挂掉时对使用上最好不造成影响或者影响最小，不用去手动修改规则。**
 * **三种Policy有的可以互相嵌套，玩法很丰富，主要用法各不相同，可能有些人只用得到一个，有人需要两个，有的需要三个。**
 * **写了三种设置，第三种应该最具普遍性**
 
@@ -11,7 +12,7 @@
 3. **Static Policy**：按照中文理解是静态策略，这个策略是需要手动操作的，所以如果设置Static Policy之后APP会多个Switch标签，具体后面说
 
 ### 我的使用
-### 首先说明，我已开启默认的Latency Policy——PROXY
+### 首先说明，我已开启自带的Latency Policy——PROXY
 **下面所有截图中名称带勾符号✔️的是Static Policy，带云符号☁️的SSID Policy，带手表符号⌚️的是Latency Policy**
 
 ### 最简单的情况
@@ -57,7 +58,7 @@ Latency Policy我就不多介绍，就是选择几组节点进行测速然后得
 2. 新建一个Static Policy（如✔️Alias）并选择一个或者多个Latency Policy，并根据需求添加节点或者是DIRECT
 
 * 如下图所示，最适合大众的应该要『动静结合』，DOMAIN-KEYWORD,youtube,✔️Alias，在大多数情况下【✔️Alias】中勾选的是【⌚️Alias】，但 是在必要时仍可以切换，这样才是最方便的，可以满足大多数需求。
-* 如果只有动（Latency Policy）的话略有点掌控不住的感觉，如果需求稳定，完全不需要Static Policy来切换也是可以的，只要在规则后面选择Latency Policy的名字即可，为什么不选具体节点？使用Policy对我来说最需要的就是在某个节点挂掉时我最好不需要操作或者操作步骤最少。
+* 如果只有动（Latency Policy）的话略有点掌控不住的感觉，如果需求稳定，完全不需要Static Policy来切换也是可以的，只要在规则后面选择Latency Policy的名字即可。
 * 就『动静结合』为例，Apple服务我平时选择节点之类的策略，需要切换成直连的话很方便，如果规则后面是Latency Policy就麻烦一点了。
 
 ![Latency Policy](https://cdn-pro.dprcdn.net/files/acc_56260/wSQlhg)
