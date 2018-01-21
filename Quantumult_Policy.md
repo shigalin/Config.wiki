@@ -35,6 +35,8 @@
 ![Latency Policy](https://cdn-pro.dprcdn.net/files/acc_56260/wSQlhg)
 
 ### 理解二
+**拿大家熟悉的Surge来举例，当GROUP选择SSID的时候，在使用过程中是不能切换的。按照Quantumult的Policy名称来说就是只有SSID Policy和Latency Policy（或节点或自带策略）组合使用，而Quantumult的组合可能性就更多了**
+
 **SSID Policy**：
 按照我个人的使用过程中，我将它理解为场景。如下图所示，我在WiFi和移动网络下设置为PROXY的测速组，Mayuyu_5G是一个具有代理功能的无线路由器，所以我设置为直连，走路由器的代理。
 
