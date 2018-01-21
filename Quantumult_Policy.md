@@ -2,7 +2,7 @@
 
 * **为什么使用Policy？对我来说就是在某个节点挂掉时对使用上最好不造成影响或者影响最小，不用去手动修改规则。**
 * 三种Policy有的可以互相嵌套，玩法很丰富，主要用法各不相同，可能有些人只用得到一个，有人需要两个，有的需要三个。
-* 写了三种设置，第三种应该最具普遍性。
+* 写了三种设置，第一种应该最具普遍性。
 
 ![三种Policy](https://cdn-pro.dprcdn.net/files/acc_56260/W8hr3Q)
 
@@ -19,7 +19,21 @@
 * 规则中直接选择Latency Policy（或者开启测试的PROXY）并没有Switch的过程，所以就不截图叙述了
 * 选择Latency Policy之后在使用过程中并不需要切换工作，除非节点全挂，再进Policy设置
 
+
 ### 理解一
+
+**这可能是最常使用的**
+
+1. 新建一个或者多个Latency Policy（如⌚️移动）并选择需要测速的节点
+2. 新建一个Static Policy（如✔️Alias）并选择一个或者多个Latency Policy，并根据需求添加节点或者是DIRECT
+
+* 如下图所示，最适合大众的应该要『动静结合』，DOMAIN-KEYWORD,youtube,✔️Alias，在大多数情况下【✔️Alias】中勾选的是【⌚️移动】，这是『动』,规则走哪个节点全靠URL测速结果，但是在必要时仍可以切换『静』（指定节点）或者说另一个『动』（另一组Latency Policy），这样才是最方便的，可以满足大多数需求。
+* 如果只有『动』（Latency Policy）的话略有点掌控不住的感觉，如果需求稳定，完全不需要Static Policy来切换也是可以的，只要在规则后面选择Latency Policy的名字即可。
+* 就『动静结合』为例，Apple服务我平时选择节点之类的策略，需要切换成直连的话很方便，如果规则后面是Latency Policy就麻烦一点了。
+
+![Latency Policy](https://cdn-pro.dprcdn.net/files/acc_56260/wSQlhg)
+
+### 理解二
 **SSID Policy**：
 按照我个人的使用过程中，我将它理解为场景。如下图所示，我在WiFi和移动网络下设置为PROXY的测速组，Mayuyu_5G是一个具有代理功能的无线路由器，所以我设置为直连，走路由器的代理。
 
@@ -37,27 +51,13 @@
 
 ![Static Policy](https://cdn-pro.dprcdn.net/files/acc_56260/tyABzc)
 
-### 理解二
+### 理解三
 
 **下面这种逻辑我并不常用，如果有问题请与我联系进行修正**
 
-之前说SSID Policy我把它当作一个场景，那第二种方法就是让我的规则选择的就是一个场景，然后在场景中切换。最终的体现是这样的：DOMAIN-KEYWORD,youtube,☁️Alias
+之前说SSID Policy我把它当作一个场景，那第三种方法就是让我的规则选择的就是一个场景，然后在场景中切换。最终的体现是这样的：DOMAIN-KEYWORD,youtube,☁️Alias
 
 如下图所示，平时默认是的一组Latency Policy，在我需要的时候可以切换成另一组Latency Policy或者是节点之类的，甚至可以是另一个SSID Policy，当然如果是SSID Policy可能逻辑有点乱，主要是说明Policy设置的丰富性。
 
-![理解二](https://cdn-pro.dprcdn.net/files/acc_56260/SJcOUo)
+![理解三](https://cdn-pro.dprcdn.net/files/acc_56260/SJcOUo)
 
-### 理解三
-
-**这可能是最常使用的**
-
-应该说是“理解一”的简化版，不使用SSID Policy
-
-1. 新建一个或者多个Latency Policy（如⌚️移动）并选择需要测速的节点
-2. 新建一个Static Policy（如✔️Alias）并选择一个或者多个Latency Policy，并根据需求添加节点或者是DIRECT
-
-* 如下图所示，最适合大众的应该要『动静结合』，DOMAIN-KEYWORD,youtube,✔️Alias，在大多数情况下【✔️Alias】中勾选的是【⌚️移动】，这是『动』,规则走哪个节点全靠URL测速结果，但是在必要时仍可以切换『静』（指定节点）或者说另一个『动』（另一组Latency Policy），这样才是最方便的，可以满足大多数需求。
-* 如果只有『动』（Latency Policy）的话略有点掌控不住的感觉，如果需求稳定，完全不需要Static Policy来切换也是可以的，只要在规则后面选择Latency Policy的名字即可。
-* 就『动静结合』为例，Apple服务我平时选择节点之类的策略，需要切换成直连的话很方便，如果规则后面是Latency Policy就麻烦一点了。
-
-![Latency Policy](https://cdn-pro.dprcdn.net/files/acc_56260/wSQlhg)
