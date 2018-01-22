@@ -35,7 +35,8 @@
 
 ![Latency Policy](https://cdn-pro.dprcdn.net/files/acc_56260/wSQlhg)
 
-#### 如何将Policy应用到规则中？请点击观看：[操作](https://github.com/shigalin/Config/blob/master/temp/Filter_Replace.mp4?raw=true)
+#### 如何将Policy应用到规则中？在Replace的时候选择相应的Policy，Static什么都可以
+![操作gif](https://github.com/shigalin/Config/blob/master/temp/Filter_Replace.gif?raw=true)
 
 
 ### 理解二
