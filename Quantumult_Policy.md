@@ -35,6 +35,9 @@
 
 ![Latency Policy](https://cdn-pro.dprcdn.net/files/acc_56260/wSQlhg)
 
+#### 如何将Policy应用到规则中？请点击观看：[操作](https://github.com/shigalin/Config/blob/master/temp/Filter_Replace.mp4?raw=true)
+
+
 ### 理解二
 **拿大家熟悉的Surge来举例，当GROUP选择SSID的时候，在使用过程中是不能切换的。按照Quantumult的Policy名称来说就是只有SSID Policy和Latency Policy（或节点或自带策略）组合使用，而Quantumult的组合可能性就更多了**
 
