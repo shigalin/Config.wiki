@@ -31,6 +31,7 @@
 * 如下图所示，最适合大众的应该要『动静结合』，DOMAIN-KEYWORD,youtube,✔️Alias，在大多数情况下【✔️Alias】中勾选的是【⌚️移动】，这是『动』,规则走哪个节点全靠URL测速结果，但是在必要时仍可以切换『静』（指定节点）或者说另一个『动』（另一组Latency Policy），这样才是最方便的，可以满足大多数需求。
 * 如果只有『动』（Latency Policy）的话略有点掌控不住的感觉，如果需求稳定，完全不需要Static Policy来切换也是可以的，只要在规则后面选择Latency Policy的名字即可。
 * 就『动静结合』为例，Apple服务我平时选择节点之类的策略，需要切换成直连的话很方便，如果规则后面是Latency Policy就麻烦一点了。
+* 不需要URL测试？那就跟Surge中Group选择节点一样，新建Static Policy时选择节点就行。
 
 ![Latency Policy](https://cdn-pro.dprcdn.net/files/acc_56260/wSQlhg)
 
