@@ -12,9 +12,10 @@
 3. **Static Policy**：按照中文理解是静态策略，这个策略是需要手动操作的，默认设置了一个PROXY，可以切换节点(APP中间有个Switch按钮点击后可以切换，左右可滑动)
 
 ### 我的使用
-### 首先说明，我已开启自带的Latency Policy——PROXY
-### 默认设置了一个Static Policy（✔️PROXY），可以切换节点（仅规则中含有PROXY策略或使用其他Policy和PROXY策略相关时生效）
-### 当开启PROXY的测速时，切换节点也只是短时生效，因为到了时间，PROXY要进行下一轮测速而选择胜出的节点
+### 首先说明，我已开启自带的Latency Policy——PROXY，但同时PROXY也可以是Static Policy
+### 在Switch面板中可以切换节点（仅规则中含有PROXY策略或使用其他Policy和PROXY策略相关时生效），当开启PROXY的测速时，切换节点也只是短时生效，因为到了时间，PROXY要进行下一轮测速而选择胜出的节点
+### 如果不开启PROXY的测速，切换节点可以长时间生效
+
 
 **下面所有截图中名称带勾符号✔️的是Static Policy，带云符号☁️的SSID Policy，带手表符号⌚️的是Latency Policy**
 
