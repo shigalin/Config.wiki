@@ -9,7 +9,7 @@
 ### 介绍三种Policy
 1. **SSID Policy**：分别选择在WiFi和移动网络中使用的策略，也可以指定特定WiFi下的使用的策略。**注意**：策略可以是某个节点、Latency Policy、Static Policy、PROXY、DIRECT、REJECT
 2. **Latency Policy**：测速组，启动时测速，然后每20（也可选10）分钟测速一次。主要是选中几组节点进行URL测速，防止某个节点掉线而影响使用的情况。**注意**：测速，只是比较延迟，和实际的下载速度并没有关系。所以建议选择的时候最好是速度差不多的节点在一起，那种延迟低但是速度不快的最好不要选择
-3. **Static Policy**：按照中文理解是静态策略，这个策略是需要手动操作的，默认设置了一个PROXY，可以切换节点(APP中间有个Switch按钮点击后可以切换，左右可滑动)
+3. **Static Policy**：按照中文理解是静态策略，这个策略是需要手动操作的，默认设置了一个PROXY，可以切换节点(新建Static Policy之后APP中间有个Switch按钮点击后可以切换，左右可滑动)
 
 ### 我的使用
 ### 进入Settings—Policy—PROXY，开启开关，选择节点，save之后可以触发PROXY的Latency Policy身份，在Settings—Policy点击右上角新建任意一个Static Policy可以触发PROXY的Static Policy身份
