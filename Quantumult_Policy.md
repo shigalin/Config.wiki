@@ -16,7 +16,6 @@
 ### 默认设置了一个Static Policy（✔️PROXY），可以切换节点（仅规则中含有PROXY策略或使用其他Policy和PROXY策略相关时生效）
 ### 当开启PROXY的测速时，切换节点也只是短时生效，因为到了时间，PROXY要进行下一轮测速而选择胜出的节点
 
-当开启PROXY的测速时，切换也只是短暂生效
 **下面所有截图中名称带勾符号✔️的是Static Policy，带云符号☁️的SSID Policy，带手表符号⌚️的是Latency Policy**
 
 ### 最简单的情况
