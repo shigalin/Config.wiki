@@ -14,7 +14,7 @@
 ### 我的使用
 ### 进入Settings—Policy—PROXY，开启开关，选择节点，save之后可以触发PROXY的Latency Policy身份，在Settings—Policy点击右上角新建任意一个Static Policy可以触发PROXY的Static Policy身份
 ### 我已开启自带的Latency Policy——PROXY，但同时PROXY也可以是Static Policy（但是当开启PROXY测速时，其Latency Policy身份占主导地位，Static Policy身份则是辅助）
-### 在Switch面板中可以切换节点（仅规则中含有PROXY策略或使用其他Policy和PROXY策略相关时生效），当开启PROXY的测速时，切换节点也只是短时生效，因为到了时间，PROXY要进行下一轮测速而选择胜出的节点
+### 在Switch面板中可以切换节点（仅规则中含有PROXY策略或使用规则选中的Policy使用到PROXY策略时生效），当开启PROXY的测速时，切换节点也只是短时生效，因为到了时间，PROXY要进行下一轮测速而选择胜出的节点
 ### 如果不开启PROXY的测速，切换节点可以长时间生效
 
 
