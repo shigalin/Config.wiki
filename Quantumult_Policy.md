@@ -16,7 +16,7 @@
 * **我已开启自带的Latency Policy——PROXY，但同时PROXY也可以是Static Policy（但是当开启PROXY测速时，其Latency Policy身份占主导地位，Static Policy身份则是辅助）**
 * **在Switch面板中可以切换节点（仅规则中含有PROXY策略或使用规则选中的Policy使用到PROXY策略时生效），当开启PROXY的测速时，切换节点也只是短时生效，因为到了时间，PROXY要进行下一轮测速而选择胜出的节点**
 * **PROXY不是全功能的Latency Policy（最多选择10个）和Static Policy（只能选择节点），适合轻量级使用**
-* **为什么隐藏Switch标签？因为PROXY是轻量级使用，没有额外的Static Policy的需求，进入Settings Servers就能实现切换的功能**
+* **为什么隐藏Switch标签？因为PROXY是轻量级使用，没有额外的Static Policy的需求，进入Settings—Servers就能实现切换的功能**
 * **如果不开启PROXY的测速，切换节点可以长时间生效**
 
 
