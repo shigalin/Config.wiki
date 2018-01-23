@@ -11,11 +11,11 @@
 2. **Latency Policy**：测速组，启动时测速，然后每20（也可选10）分钟测速一次。主要是选中几组节点进行URL测速，防止某个节点掉线而影响使用的情况。**注意**：测速，只是比较延迟，和实际的下载速度并没有关系。所以建议选择的时候最好是速度差不多的节点在一起，那种延迟低但是速度不快的最好不要选择
 3. **Static Policy**：按照中文理解是静态策略，这个策略是需要手动操作的，默认设置了一个PROXY，可以切换节点(新建Static Policy之后APP中间有个Switch按钮点击后可以切换，左右可滑动)
 
-### 我的使用
-### 进入Settings—Policy—PROXY，开启开关，选择节点，save之后可以触发PROXY的Latency Policy身份，在Settings—Policy点击右上角新建任意一个Static Policy可以触发PROXY的Static Policy身份
-### 我已开启自带的Latency Policy——PROXY，但同时PROXY也可以是Static Policy（但是当开启PROXY测速时，其Latency Policy身份占主导地位，Static Policy身份则是辅助）
-### 在Switch面板中可以切换节点（仅规则中含有PROXY策略或使用规则选中的Policy使用到PROXY策略时生效），当开启PROXY的测速时，切换节点也只是短时生效，因为到了时间，PROXY要进行下一轮测速而选择胜出的节点
-### 如果不开启PROXY的测速，切换节点可以长时间生效
+### 使用前说明
+* **进入Settings—Policy—PROXY，开启开关，选择节点，save之后可以触发PROXY的Latency Policy身份，在Settings—Policy点击右上角新建任意一个Static Policy可以触发PROXY的Static Policy身份**
+* **我已开启自带的Latency Policy——PROXY，但同时PROXY也可以是Static Policy（但是当开启PROXY测速时，其Latency Policy身份占主导地位，Static Policy身份则是辅助）**
+* **在Switch面板中可以切换节点（仅规则中含有PROXY策略或使用规则选中的Policy使用到PROXY策略时生效），当开启PROXY的测速时，切换节点也只是短时生效，因为到了时间，PROXY要进行下一轮测速而选择胜出的节点**
+* **如果不开启PROXY的测速，切换节点可以长时间生效**
 
 
 **下面所有截图中名称带勾符号✔️的是Static Policy，带云符号☁️的SSID Policy，带手表符号⌚️的是Latency Policy**
