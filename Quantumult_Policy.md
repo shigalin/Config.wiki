@@ -13,6 +13,10 @@
 
 ### 我的使用
 ### 首先说明，我已开启自带的Latency Policy——PROXY
+### 默认设置了一个Static Policy（✔️PROXY），可以切换节点（仅规则中含有PROXY策略或使用其他Policy和PROXY策略相关时生效）
+### 当开启PROXY的测速时，切换节点也只是短时生效，因为到了时间，PROXY要进行下一轮测速而选择胜出的节点
+
+当开启PROXY的测速时，切换也只是短暂生效
 **下面所有截图中名称带勾符号✔️的是Static Policy，带云符号☁️的SSID Policy，带手表符号⌚️的是Latency Policy**
 
 ### 最简单的情况
@@ -27,7 +31,7 @@
 
 1. 新建一个或者多个Latency Policy（如⌚️移动）并选择需要测速的节点
 2. 新建一个Static Policy（如✔️Alias）并选择一个或者多个Latency Policy，并根据需求添加节点或者是DIRECT
-3. 不需要URL测试？那就跟Surge中Group选择节点一样，不需要新建Latency Policy，只需要新建Static Policy并选择节点就行
+3. 不需要URL测试？那就跟Surge中Group选择节点一样，不需要新建Latency Policy，只需要新建Static Policy并选择节点就行（自带的Static Policy——✔️PROXY只包含节点）
 
 * 如下图所示，最适合大众的应该要『动静结合』，DOMAIN-KEYWORD,youtube,✔️Alias，在大多数情况下【✔️Alias】中勾选的是【⌚️移动】，这是『动』,规则走哪个节点全靠URL测速结果，但是在必要时仍可以切换『静』（指定节点）或者说另一个『动』（另一组Latency Policy），这样才是最方便的，可以满足大多数需求。
 * 如果只有『动』（Latency Policy）的话略有点掌控不住的感觉，如果需求稳定，完全不需要Static Policy来切换也是可以的，只要在规则后面选择Latency Policy的名字即可。
