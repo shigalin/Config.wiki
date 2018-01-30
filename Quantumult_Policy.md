@@ -12,7 +12,7 @@
 > 1. **SSID Policy**：分别选择在WiFi和移动网络中使用的策略，也可以指定特定WiFi下的使用的策略。**注意**：策略可以是某个节点、Latency Policy、Static Policy、PROXY、DIRECT、REJECT。
 > 2. **Latency Policy**：测速组，启动时测速，然后每20（也可选10）分钟测速一次。主要是选中几组节点进行URL测速，防止某个节点掉线而影响使用的情况。**注意**：测速，只是比较延迟，和实际的下载速度并没有关系。所以建议选择的时候最好是速度差不多的节点在一起，那种延迟低但是速度不快的最好不要选择。
 > 3. **Static Policy**：按照中文理解是静态策略，这个策略是需要手动操作的，可以切换节点。
-> 4. **PROXY是个特殊的存在，可以作为Latency Policy来使用，进入Policy-PROXY中选择需要测速的节点（最多10个）保存。当服务器数量不止一个的时候，PROXY可以作为Static Policy来切换节点，界面会出现一个Switch标签，点击之后左右切换，可以调用不同的Static Policy。**
+> 4. **PROXY是个特殊的存在，可以作为Latency Policy来使用，进入Settings—Policy—PROXY中选择需要测速的节点（最多10个）保存。当服务器数量不止一个的时候，PROXY可以作为Static Policy来切换节点，界面会出现一个Switch标签，点击之后左右切换，可以调用不同的Static Policy。**
 
 ### 使用前说明
 > * 在Switch面板中可以切换节点（仅规则中含有PROXY策略或使用规则选中的Policy使用到PROXY策略时生效），当开启PROXY的测速时，切换节点也只是短时生效，因为到了时间，PROXY要进行下一轮测速而选择胜出的节点。
