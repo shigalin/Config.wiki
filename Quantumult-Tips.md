@@ -12,4 +12,7 @@
   #### 就跟我上面说的原理一样，就是批量替换。填入老的Policy和新的Policy，实现替换即可。
   ![批量替换](https://github.com/shigalin/Config/raw/master/Pic/updatePolicy.JPG)
 
+* ### 问：为什么我地图上显示的节点不是我选择的？
+  ### 答：这是一个上古问题，不过现在的解答有了不同。
+
 
