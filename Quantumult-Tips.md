@@ -13,6 +13,6 @@
   ![批量替换](https://github.com/shigalin/Config/raw/master/Pic/updatePolicy.JPG)
 
 * ### 问：为什么我地图上显示的节点不是我选择的？
-  ### 答：这是一个上古问题，不过现在的解答有了不同。
+  ### 答：这是一个上古问题，不过现在有了不同的答案。
 
 
