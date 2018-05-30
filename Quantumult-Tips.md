@@ -7,7 +7,9 @@
   #### 不同使用者的需求不同，之所以有如此多选项就是因为有些人Netflix需要选择一种Policy，Apple服务需要选择一种Policy。如果你只需要一种Policy，那就把**所有选择PROXY的**改成你需要的Policy，不管是Static、Latency或者SSID。如果你不懂，出现建议选择DIRECT的还是选择DIRECT，以免造成不必要的麻烦。
   #### 最后记得点OK。
   #### 选择Policy的原理很简单，就是批量替换。例如HOST-SUFFIX,netflix.com,PROXY这是Netflix服务，如果Netflix选择了✔️NETFLIX，即规则变成了HOST-SUFFIX,netflix.com,✔️NETFLIX。  
-![更新规则及选择Policy](https://github.com/shigalin/Config/raw/master/Pic/updateRules.JPG)  
-  #### 如果没有订阅规则，规则只是在
+  ![更新规则及选择Policy](https://github.com/shigalin/Config/raw/master/Pic/updateRules.JPG)  
+  #### 如果没有订阅规则，规则只是在本地的。进入Settings-Filter，点击右上角的铅笔图标，出现编辑框。
+  #### 就跟我上面说的原理一样，就是批量替换。填入老的Policy和新的Policy，实现替换即可。
+  ![批量替换](https://github.com/shigalin/Config/raw/master/Pic/updatePolicy.JPG)
 
 
