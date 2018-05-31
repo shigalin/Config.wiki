@@ -12,7 +12,10 @@
   #### 就跟我上面说的原理一样，就是批量替换。填入老的Policy和新的Policy，实现替换即可。
   ![批量替换](https://github.com/shigalin/Config/raw/master/Pic/updatePolicy.JPG)
 
+* ### 问：为什么我没有Switch按钮？
+  ### 答：新建一个Static Policy就可以激活Switch。点击Switch是一个选择面板，多个Static可以左右滑动。
+
 * ### 问：为什么我地图上显示的节点不是我选择的？
-  ### 答：地图上显示的是PROXY策略的选择的节点。
+  ### 答：地图上显示的是PROXY策略的选择的节点。（待更新）
 
 
