@@ -14,6 +14,9 @@
 
 * ### 问：为什么我没有Switch按钮？
   ### 答：新建一个Static Policy就可以激活Switch。点击Switch是一个选择面板，多个Static可以左右滑动。
+  #### 如下图所示，这是一个Static Policy，为Netflix建立的Policy，添加的选项可以是Latency或者是单节点，SSID甚至是另一个Static也是可以的。
+  #### 有什么用？以下图为例，当我准备Netflix换区的时候，我并不需要去替换规则中的Policy，切换操作即可。比如HOST-SUFFIX,netflix.com,✔️NETFLIX不变，因为✔️NETFLIX可以再去指向不同的地方。与之相反的就是Shadowrocket，在配置文件中只能选择单节点，DOMAIN-SUFFIX,netflix.com,HK，如果想切换成美区，要么把规则改成DOMAIN-SUFFIX,netflix.com,US或者是将名为HK的节点信息改成US的。
+  <div align="center"><img src="https://github.com/shigalin/Config/raw/master/Pic/IMG_3086.PNG"  width="50%"></div>
 
 * ### 问：为什么我地图上显示的节点不是我选择的？
   ### 答：地图上显示的是PROXY策略的选择的节点或第一个Customized Policy选择的节点。
