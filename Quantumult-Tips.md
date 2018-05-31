@@ -16,8 +16,10 @@
   ### 答：新建一个Static Policy就可以激活Switch。点击Switch是一个选择面板，多个Static可以左右滑动。
 
 * ### 问：为什么我地图上显示的节点不是我选择的？
-  ### 答：地图上显示的是PROXY策略的选择的节点。（待更新）
-
+  ### 答：地图上显示的是PROXY策略的选择的节点或第一个Customized Policy选择的节点。
+  #### 在下图（左）中属于默认状态，地图显示的是PROXY策略选择的节点。如果你不是以PROXY为主要策略的话，可以点击被圈的"PROXY"选择隐藏PROXY。
+  #### 原先的"PROXY"变成了"Automatic Speed Test(Total)"即地图显示这个Policy选择的节点，该Policy为Customized Policy排序第一的Policy，可以是Static、SSID或者是Latency，如下图（右）。
+  ![隐藏PROXY](https://github.com/shigalin/Config/raw/master/Pic/IMG_3085.JPG)
 * ### 问：Quantumult可以测速吗？
   ### 答：网速是不能测，但是测试网络是否通可以的。
   #### 第一种方法，进入Statistics—Server Status测速
